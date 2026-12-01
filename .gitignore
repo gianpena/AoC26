@@ -3,3 +3,4 @@
 input
 **/input
 .idea/
+__pycache__/
