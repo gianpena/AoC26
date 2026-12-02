@@ -3,7 +3,7 @@ from aocinput import AOCInput, InputMode
 from collections import Counter
 c = Counter()
 
-for line in AOCInput(2026, 1, InputMode.REAL_INPUT).lines():
+for line in AOCInput(year=2026, day=1, mode=InputMode.REAL_INPUT).lines():
     n = int(line)
     c[n] += 1
 

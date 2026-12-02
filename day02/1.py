@@ -3,7 +3,7 @@ from aocinput import AOCInput, InputMode
 d = {'r': 0, 'o': 1, 'y': 2, 'g': 3, 'b': 4, 'v': 5}
 
 instructions = ''
-for line in AOCInput(2026, 2, InputMode.REAL_INPUT).lines():
+for line in AOCInput(year=2026, day=2, mode=InputMode.REAL_INPUT).lines():
     instructions = line.strip()
 
 pos = 0

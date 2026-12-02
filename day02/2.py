@@ -12,7 +12,7 @@ orderings = [
 ]
 
 instructions = ''
-for line in AOCInput(2026, 2, InputMode.REAL_INPUT).lines():
+for line in AOCInput(year=2026, day=2, mode=InputMode.REAL_INPUT).lines():
     instructions = line.strip()
 
 from collections import Counter
