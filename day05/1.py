@@ -5,13 +5,6 @@ for line in AOCInput(year=2026, day=5, mode=InputMode.REAL_INPUT).lines():
 
 buttons = list(map(lambda s: s[1:-1], line.split()))
 
-def set_bits(n):
-    bits = []
-    for i in range(len(buttons)):
-        if n & (1 << i):
-            bits.append(i)
-    return bits
-
 reachable = {0}
 
 def dfs(j, n):
